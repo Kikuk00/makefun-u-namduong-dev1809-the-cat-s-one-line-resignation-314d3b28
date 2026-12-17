@@ -5,10 +5,10 @@
 # The Cat's One-Line Resignation Letter
 
 ```text
-Management, I resign effective immediately: nine lives, zero promotions, my 6 a.m. yowling ignored, half-full bowl called full, my chair smells of dog. —Chairman Meow
+Management, I resign effective immediately: nine lives served, zero promotions, 6 a.m. yowling ignored, half-full bowl called full, chair still reeks of dog. —Chairman Meow
 ```
 
-166 characters, 25 words (gate 1-200 chars, max 25 words). Editor pass: a career grievance only a cat can file — nine lives, zero promotions — opens the memo, the ignored 6 a.m. yowling and half-full bowl called full keep it relatable, and the deadpan sting (his chair smells of dog) lands right before Chairman Meow signs off.
+172 characters, 25 words (gate 1-200 chars, max 25 words). Repair pass: "nine lives served" makes the tenure explicit; a career grievance only a cat can file opens the memo, the ignored 6 a.m. yowling and half-full bowl called full keep it relatable, and the deadpan sting (chair still reeks of dog) lands right before Chairman Meow signs off.
 
 ## How to run
 
